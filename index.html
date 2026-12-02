@@ -1,0 +1,180 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>General Knowledge Exam Practice</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/questions.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>General Knowledge Exam</h1>
+        <p>Test your knowledge and challenge yourself.</p>
+    </header>
+
+
+    <main id="app">
+
+        <!-- =========================
+             LOGIN SCREEN
+        ========================== -->
+
+        <section id="login-screen">
+
+            <h2>Student Login</h2>
+
+            <p>Enter your credentials to access the examination.</p>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter your username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <p id="login-error" hidden></p>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- =========================
+             WELCOME SCREEN
+        ========================== -->
+
+        <section id="welcome-screen" hidden>
+
+            <h2>Welcome to the Examination</h2>
+
+            <p>Before starting, please read the instructions.</p>
+
+            <ul>
+                <li>There are 20 questions.</li>
+                <li>Each question has four possible answers.</li>
+                <li>Each question carries one mark.</li>
+                <li>You have 20 minutes to complete the examination.</li>
+                <li>You can navigate between questions.</li>
+                <li>You can change your answers before submitting.</li>
+                <li>Your examination will be submitted automatically when time expires.</li>
+            </ul>
+
+            <button id="start-btn">Start Examination</button>
+
+        </section>
+
+
+        <!-- =========================
+             EXAMINATION SCREEN
+        ========================== -->
+
+         
+<section id="exam-screen" hidden>
+
+    <div class="exam-layout">
+
+        <!-- Question Navigation Sidebar -->
+        <aside class="question-sidebar">
+
+            <h3>Question Navigator</h3>
+
+            <div id="question-grid"></div>
+
+            <div class="grid-legend">
+                <p><span class="legend-box answered"></span> Answered</p>
+                <p><span class="legend-box current"></span> Current</p>
+                <p><span class="legend-box unanswered"></span> Unanswered</p>
+            </div>
+
+        </aside>
+
+        <!-- Main Examination Area -->
+        <div class="exam-content">
+
+            <div class="exam-info">
+                <p id="question-counter"></p>
+                <p id="timer">20:00</p>
+            </div>
+
+            <h2 id="question-text"></h2>
+
+            <div id="options-container"></div>
+
+            <div class="navigation">
+                <button id="previous-btn">Previous</button>
+                <button id="next-btn">Next</button>
+                <button id="submit-btn" hidden>Submit Examination</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- =========================
+             RESULTS SCREEN
+        ========================== -->
+
+        <section id="result-screen" hidden>
+
+            <h2>Examination Completed!</h2>
+
+            <p id="score"></p>
+
+            <p id="percentage"></p>
+
+            <p id="result-message"></p>
+
+            <div id="review-container"></div>
+
+            <button id="retry-btn" type="button">
+                Try Again
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>General Knowledge Examination Practice</p>
+
+    </footer>
+
+</body>
+
+</html>
